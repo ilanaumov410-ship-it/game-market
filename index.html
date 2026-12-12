@@ -600,7 +600,7 @@
         <div class="ny-banner">
             <div>
                 <h3>🎄 Новогоднее обновление цен</h3>
-                <p>Цены на игры подстроены под рынок Playerok с небольшой наценкой, Steam и Roblox без изменений. Заказ сразу открывается в чате Telegram.</p>
+                <p>Цены на Discord и Spotify обновлены по подборке с небольшой наценкой, остальное без изменений. Заказ сразу открывается в чате Telegram.</p>
             </div>
             <div class="ny-badge">WINTER SALE</div>
         </div>
@@ -656,7 +656,7 @@
         </div>
     </div>
 
-    <!-- STEAM (БЕЗ ИЗМЕНЕНИЙ) -->
+    <!-- STEAM -->
     <div id="page-steam" class="container">
         <div class="page-header">
             <h2>🎄 STEAM ПОПОЛНЕНИЕ</h2>
@@ -678,7 +678,7 @@
         </div>
     </div>
 
-    <!-- BRAWL STARS (ПО ЦЕНАМ PLAYEROK +15-20 ₽) -->
+    <!-- BRAWL STARS -->
     <div id="page-bs" class="container">
         <div class="page-header">
             <h2>⚡ BRAWL STARS</h2>
@@ -706,7 +706,7 @@
         </div>
     </div>
 
-    <!-- ROBLOX (БЕЗ ИЗМЕНЕНИЙ) -->
+    <!-- ROBLOX -->
     <div id="page-rbx" class="container">
         <div class="page-header">
             <h2>💎 ROBLOX</h2>
@@ -728,7 +728,7 @@
         </div>
     </div>
 
-    <!-- GENSHIN IMPACT (ПО ЦЕНАМ PLAYEROK +15 ₽) -->
+    <!-- GENSHIN IMPACT -->
     <div id="page-genshin" class="container">
         <div class="page-header">
             <h2>✨ GENSHIN IMPACT</h2>
@@ -770,27 +770,31 @@
         </div>
     </div>
 
-    <!-- DISCORD NITRO -->
+    <!-- DISCORD NITRO (ПО ПОДБОРКЕ +15-20 ₽) -->
     <div id="page-dc" class="container">
         <div class="page-header">
             <h2>🚀 DISCORD NITRO</h2>
             <button class="back-btn" onclick="openPage('main')">Назад</button>
         </div>
         <div class="item-row">
-            <div class="item-info"><span class="item-name">Nitro Basic (1 Месяц)</span><span class="item-desc">Подарок на аккаунт</span></div>
-            <div class="item-right"><span class="item-price">150 ₽</span><button class="item-buy" onclick="orderFixed('Discord Nitro Basic (1 Месяц)', 150)">Перейти к оплате</button></div>
+            <div class="item-info"><span class="item-name">Nitro Basic (1 Месяц)</span><span class="item-desc">Подарком на аккаунт (подборка +16 ₽)</span></div>
+            <div class="item-right"><span class="item-price">315 ₽</span><button class="item-buy" onclick="orderFixed('Discord Nitro Basic (1 Месяц)', 315)">Перейти к оплате</button></div>
         </div>
         <div class="item-row">
-            <div class="item-info"><span class="item-name">Nitro Full (1 Месяц)</span><span class="item-desc">Полная подписка</span></div>
-            <div class="item-right"><span class="item-price">355 ₽</span><button class="item-buy" onclick="orderFixed('Discord Nitro Full (1 Месяц)', 355)">Перейти к оплате</button></div>
+            <div class="item-info"><span class="item-name">Nitro Full (1 Месяц)</span><span class="item-desc">Без входа / подарок (подборка +20 ₽)</span></div>
+            <div class="item-right"><span class="item-price">519 ₽</span><button class="item-buy" onclick="orderFixed('Discord Nitro Full (1 Месяц)', 519)">Перейти к оплате</button></div>
         </div>
         <div class="item-row">
-            <div class="item-info"><span class="item-name">Nitro Full (1 Год)</span><span class="item-desc">Годовой тариф</span></div>
-            <div class="item-right"><span class="item-price">2810 ₽</span><button class="item-buy" onclick="orderFixed('Discord Nitro Full (1 Год)', 2810)">Перейти к оплате</button></div>
+            <div class="item-info"><span class="item-name">Nitro Full (3 Месяца + 2 Буста)</span><span class="item-desc">Подборка +16 ₽</span></div>
+            <div class="item-right"><span class="item-price">365 ₽</span><button class="item-buy" onclick="orderFixed('Discord Nitro Full (3 Месяца + 2 Буста)', 365)">Перейти к оплате</button></div>
+        </div>
+        <div class="item-row">
+            <div class="item-info"><span class="item-name">Nitro Full (1 Год)</span><span class="item-desc">Годовой тариф (+15 ₽)</span></div>
+            <div class="item-right"><span class="item-price">2825 ₽</span><button class="item-buy" onclick="orderFixed('Discord Nitro Full (1 Год)', 2825)">Перейти к оплате</button></div>
         </div>
     </div>
 
-    <!-- PUBG MOBILE (ПО ЦЕНАМ PLAYEROK +15 ₽) -->
+    <!-- PUBG MOBILE -->
     <div id="page-pubg" class="container">
         <div class="page-header">
             <h2>🎯 PUBG MOBILE</h2>
@@ -810,19 +814,23 @@
         </div>
     </div>
 
-    <!-- SPOTIFY -->
+    <!-- SPOTIFY (ПО ПОДБОРКЕ +16-20 ₽) -->
     <div id="page-spot" class="container">
         <div class="page-header">
             <h2>🎧 SPOTIFY PREMIUM</h2>
             <button class="back-btn" onclick="openPage('main')">Назад</button>
         </div>
         <div class="item-row">
-            <div class="item-info"><span class="item-name">Individual (1 Месяц)</span><span class="item-desc">Новогодняя цена</span></div>
-            <div class="item-right"><span class="item-price">150 ₽</span><button class="item-buy" onclick="orderFixed('Spotify Individual (1 Месяц)', 150)">Перейти к оплате</button></div>
+            <div class="item-info"><span class="item-name">Spotify Premium (1 Месяц, Family)</span><span class="item-desc">Подборка +16 ₽</span></div>
+            <div class="item-right"><span class="item-price">365 ₽</span><button class="item-buy" onclick="orderFixed('Spotify Premium 1 Месяц (Family)', 365)">Перейти к оплате</button></div>
         </div>
         <div class="item-row">
-            <div class="item-info"><span class="item-name">Individual (12 Месяцев)</span><span class="item-desc">Подписка на год</span></div>
-            <div class="item-right"><span class="item-price">1210 ₽</span><button class="item-buy" onclick="orderFixed('Spotify Individual (12 Месяцев)', 1210)">Перейти к оплате</button></div>
+            <div class="item-info"><span class="item-name">Spotify Premium (3 Месяца, Individual)</span><span class="item-desc">Подборка +20 ₽</span></div>
+            <div class="item-right"><span class="item-price">669 ₽</span><button class="item-buy" onclick="orderFixed('Spotify Premium 3 Месяца (Individual)', 669)">Перейти к оплате</button></div>
+        </div>
+        <div class="item-row">
+            <div class="item-info"><span class="item-name">Spotify Premium (12 Месяцев, Individual)</span><span class="item-desc">Подборка +20 ₽</span></div>
+            <div class="item-right"><span class="item-price">1919 ₽</span><button class="item-buy" onclick="orderFixed('Spotify Premium 12 Месяцев (Individual)', 1919)">Перейти к оплате</button></div>
         </div>
     </div>
 
@@ -832,8 +840,8 @@
             <h2>🎄 НОВОСТИ</h2>
         </div>
         <div class="info-card">
-            <h3>❄️ Обновление цен под маркетплейс</h3>
-            <p>Скорректировали цены на игры под уровень продавцов Playerok с небольшой надбавкой, а Steam и Roblox оставили как есть.</p>
+            <h3>❄️ Обновление цен на Discord и Spotify</h3>
+            <p>Подняли цены на подписки Discord Nitro и Spotify по свежей подборке с небольшой наценкой, остальное без изменений.</p>
         </div>
         <div class="info-card">
             <h3>⚡ Быстрое оформление через Telegram</h3>
